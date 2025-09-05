@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #mainbtn{
+        background-color: blue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    #mainbtn:hover{
+        background-color: darkblue;
+    }
+    .double-size{
+        font-size: 90px;
+    }
+</style>
+<body>
+    <button id="mainbtn" > hi </button>
+    <script>
+    //     let m = (n1,n2) => { return n1* n2 };
+    //     console.log(m(2,3));
+
+    //    let printGreeting = () => { console.log("Hello, welcome to the arrow function demo!"); };
+    //      printGreeting();
+
+    //      let runTwice = iF => { iF(); iF(); };
+    //      runTwice(printGreeting);
+
+    // let mybtn = document.getElementById("mainbtn");
+
+    // function clickHandler() {
+    //     console.log("Button clicked!");
+    //     setTimeout(() => {
+    //         mybtn.classList.add("double-size");
+    //     }, 2000);
+    // }
+    // mybtn.addEventListener("click", clickHandler);
+
+    let arr = [1,2,3,4,5];
+    let sum = 0;
+    arr.forEach(element => {
+        sum += element;
+    });
+    console.log(sum);
+
+    let squaredArr = arr.map(x => x * x);
+    console.log(squaredArr);
+
+    let sq = arr.map(x => x * x);
+    console.log(sq);
+    </script>
+</body>
+</html>
